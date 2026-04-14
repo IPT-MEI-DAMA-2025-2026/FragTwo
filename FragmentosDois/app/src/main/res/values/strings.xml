@@ -1,3 +1,18 @@
 <resources>
     <string name="app_name">Fragmentos Dois</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="titulo_fragmento_centro">fragmento ao centro</string>
+    <string name="titulo_fragmento_esquerda">fragmento à esquerda</string>
+    <string name="titulo_fragmento_direita">fragmento à direita</string>
+
+    <string name="texto_fragmento_esquerda">
+        texto no interior do fragmento \n\n
+        disposto à esquerda. \n\n
+        Podemos colocar aqui o que quisermos...
+    </string>
+
+    <string name="fragmento_centro">Centro</string>
+    <string name="fragmento_esquerda">Esquerda</string>
+    <string name="fragmento_direita">Direita</string>
+
 </resources>
